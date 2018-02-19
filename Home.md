@@ -1,6 +1,9 @@
 # Gtk Luxor Naive Demo
 Just for fun a [Julia](https://julialang.org/) code to try to put  [Luxor](https://github.com/JuliaGraphics/Luxor.jl) demos in a [Gtk](https://github.com/JuliaGraphics/Gtk.jl) canvas
 
+_some demos are adaptation of stolen demos from Luxor_    
+_except for the dynamic running clock_
+
 First of all add needed packages
 * Pkg.add("Gtk")
 * Pkg.add("Luxor")
