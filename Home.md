@@ -10,7 +10,7 @@ First of all add needed packages
 
 tested on my Linux Mint 17 (no clue if it work on MacOs or Windows) 
 
-simply clone this repo, enter in the directory either simpledemo or nanocad     
+simply clone this repo, enter in the directory either simpledemo or [[nanocad|nanocad demo]]    
 then start **Julia** *REPL* and use    
 **_include("gtkLuxorDemo.jl")_  or _include("gtkLuxorNanoCad.jl")_**
 
