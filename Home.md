@@ -10,8 +10,8 @@ First of all add needed packages
 
 tested on my Linux Mint 17 (no clue if it work on MacOs or Windows) 
 
-simply clone this repo, enter in the directory     
-then start **Julia** *REPL* and     
-**_include("gtkLuxorDemo.jl")_**
+simply clone this repo, enter in the directory either simpledemo or nanocad     
+then start **Julia** *REPL* and use    
+**_include("gtkLuxorDemo.jl")_  or _include("gtkLuxorNanoCad.jl")_**
 
 or more easy, use [**Juno**](http://junolab.org/) open and run the file, saved image will go in plot area
